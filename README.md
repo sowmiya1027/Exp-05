@@ -18,7 +18,7 @@ To design and develop a Student Enrollment System using UML diagrams to represen
 9. Draw the Component Diagram to represent the system components and their relationships.
 10. Verify all six UML diagrams based on the system requirements.
 
-# DIAGRAMS:
+## DIAGRAMS:
 ## 1. Usecase Diagram
 <img width="1052" height="921" alt="UseCaseDiagram5" src="https://github.com/user-attachments/assets/6e7aacbb-cc0d-456c-a6ea-f8a23017d5c0" />
 
@@ -37,5 +37,5 @@ To design and develop a Student Enrollment System using UML diagrams to represen
 ## 6. Package Diagram
 <img width="741" height="561" alt="PackageDiagram5" src="https://github.com/user-attachments/assets/7cc01b5e-5777-4075-9fe3-fb565b53a392" />
 
-# RESULT:
+## RESULT:
 Thus, the Student Enrollment System was successfully designed using SRS and six UML diagrams: Use Case Diagram, Class Diagram, Activity Diagram, Sequence Diagram, State Chart Diagram, and Component Diagram. The interactions between Student, Faculty, ERP, and Payment Gateway were represented successfully.
